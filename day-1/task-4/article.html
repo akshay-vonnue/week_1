@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <title>article</title>
+    <meta name="viewport" content="width=device-width" >
+  </head>
+  <body>
+
+    <h1>INDIAN EXPRESS</h1>
+    <h2>BUN JS</h2>
+
+    <figure>
+      <img src="https://picsum.photos/600/400" alt="bunjs-logo" width="300">
+      <figcaption>bun js</figcaption>
+    </figure>
+
+    <p>
+      Bun.js, or just Bun, is a powerful toolset for managing
+      <mark>JavaScript</mark> and <mark>TypeScript</mark>. It integrates
+      numerous functions into a single program. Bun functions as a JavaScript
+      runtime environment, similar to <del>Next.js</del><ins> Node.js</ins>. It
+      runs JavaScript code and includes necessary libraries and APIs for
+      developing web apps. Bun is famous for its speed, which is achieved by the
+      usage of JavaScript Core, the JavaScript engine that runs Apple's Safari
+      browser, and the Zig programming language for its basic architecture.Bun
+      includes a built-in package management,which avoids the need for other
+      tools like as <del>bpm</del><ins> npm</ins> and yarn.This automates
+      dependancy management for JavaScript projects.Bun has a test runner
+      feature,which allows you to build and run tests for your js code precisely
+      within the bun environment.Bun also serves as a bundler,improving the process of 
+      organizing several js scripts and components into a single file or a smaller 
+      collection of resources.This increases the speed of your web apps by reducing the number of
+      <del>HTP</del> <ins>HTTP</ins> requests needed to load the relevant code.
+    </p>
+
+    <pre>
+    const { serve } = require("bun");
+    serve({
+    fetch: (req) =&gt; {
+    return new Response("Hello GFG from Bun!", {
+    status: 200,
+    headers: { "Content-Type": "text/plain" },
+    });
+    },
+    // Optional: Specify a port number (defaults to 3000)
+    port: 8080,
+    });
+    console.log("Server listening on port 8080");
+    </pre>
+
+    <h2>DID YOU KNOW?</h2>
+    <p><var>(a+b)<sup>2</sup></var>=<var>a<sup>2</sup></var>+ 2ab + <var>b<sup>2</sup></var></p>
+    <p><var>2H<sub>2 +</sub></var><var>O<sub>2</sub> -></var><var>2H<sub>2</sub>O</var></p>
+  </body>
+</html>
