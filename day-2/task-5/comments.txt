@@ -1,0 +1,11 @@
+Issues and warnings on article page
+
+lighthouse:
+    - performance : 78
+    - accessibilty : 95
+    - Best practices: 100
+    - SEO : 91
+
+Axle DevTools:
+    - Issues: 0
+

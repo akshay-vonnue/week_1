@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <meta name="viewport" content="width=device-width" >
+    <title>PressRelease</title>
+  </head>
+  <body>
+    <header>
+        <h1>Introducing Claude Fable 5 and Claude Mythos 5</h1>
+        <p>
+          Claude Fable 5 Claude Mythos capabilities,API changes and availability
+          <small
+            >Published on
+            <time datetime="2026-05-05 08:30:45">May 5 2026</time></small
+          >
+        </p>
+    </header>
+      <main>
+
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiYXWy6-cBb64YVqhZUbujCaN3HP2hpSGPcLNJgIlujYsWnx8y9_HrqygP&s=10"
+          alt=""
+          width="500"
+        >
+
+        <p>
+          Claude Fable 5 is Anthropic's most capable widely released model,built
+          for the most demanding reasoning and long-horizon agentic work. Claude
+          Mythos 5 shares the same capabilities and is available only in limited
+          release through Project Glasswing. The headline change for
+          integrations: Claude Fable 5 includes safety classifiers that can
+          decline requests. Claude Mythos 5 does not include these classifiers.
+          If your integration calls Claude Fable 5, plan for three changes: new
+          response handling for refusals, fallback options for retrying on
+          another Claude model, and new billing rules. Refusals, fallback, and
+          billing on Claude Fable 5 summarizes all three.
+        </p>
+
+        <article aria-label="tokenPricing">
+            <h2 >Tokens and Pricing</h2>
+            <p>
+                Claude Fable 5 and Mythos 5 share the same specs and pricing:</p>
+                <ul>
+                    <li>
+                        Context Window and output: a <u>1M token context window</u> by default, and up to 128k output tokens per request.
+                    </li>
+                    <li>
+                        Pricing: $10 USD per million input tokens and $50 USD per million output tokens.
+                    </li>
+                </ul>
+        </article>
+
+        <section>
+            <h2>Models</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th> Model</th>
+                        <th> API model ID</th>
+                        <th> Description </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Claude Fable 5</th>
+                        <td><u>claude-fable-5</u></td>
+                        <td>Anthropic's most capable widely released model, for the most demanding reasoning and long-horizon agentic work</td>
+                    </tr>
+                    <tr>
+                        <th>Claude Mythos 5</th>
+                        <td><u>claude-mythos-5</u></td>
+                        <td>Shares Claude Fable 5's capabilities without the safety classifiers. Available through Project Glasswing. Successor to Claude Mythos Preview.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Refusals and fallbacks Claude Fable 5</h2>
+            <p>
+                Claude Fable 5 includes safety classifiers that can decline certain requests.Claude Mythos 5 does not include these classifiers,so this section applies to Claude Fable 5 only.The following
+                sections summarize what refusals mean for your integration; each links to the full guide.
+            </p>
+            <h3>Refusals</h3>
+            <p>When claude Fable 5 declines a request, the Message API returns stop_reason:"refusal" as a successful HTTP 200 response,not an error.
+                The response also reports which classifier declined the request.
+            </p>
+
+            <h3>Fallback</h3>
+            <p>A request that Claude Fable 5 refuses can usually be served by another claude model.There are three ways to retry:</p>
+                <ul>
+                    <li>
+                        Server-side:Pass the fallbacks parameter to have the API retry for you.
+                    </li>
+                    <li>
+                        Client-side:Use the SDK middleware to retry from the client on any platform.
+                    </li>
+                    <li>
+                        Manual:Build the retry yourself,on any platform and in any language.
+                    </li>
+                </ul>
+
+        </section>
+
+        <section>
+            <h2>Availability</h2>
+            <p>Claude Fable 5 an Claude Mythos 5 both become available on June 9,2026:</p>
+            <ul>
+                <li>Claude Fable 5 is generally available on the claude API,Amazon Bedrock,Claude Platform for AWS and Google Cloud</li>
+                <li>Claude Mythos 5 is not generally available:it is offered in limited availability to approved customers in project Glasswing.
+                    for access contact your Anthropic,AWS or Google Cloud Account team.customers without access to claude mythos 5 can use Claude Fable 5
+                    ,which is generally available and offers the same capabilities.
+                </li>
+            </ul>
+        </section>
+
+        <blockquote cite="https://www.techradar.com/pro/quote-of-the-day-by-anthropic-ceo-dario-amodei-humanity-is-about-to-be-handed-almost-unimaginable-power-and-it-is-deeply-unclear-whether-we-possess-the-maturity-to-wield-it-warnings-on-the-looming-threat-of-beyond-human-ai">
+            "Humanity is about to be handed almost unimaginable power, and it is deeply unclear whether we possess the maturity to wield it." — Dario Amodei, CEO
+            <cite> in his
+                <a href="https://www.techradar.com/pro/quote-of-the-day-by-anthropic-ceo-dario-amodei-humanity-is-about-to-be-handed-almost-unimaginable-power-and-it-is-deeply-unclear-whether-we-possess-the-maturity-to-wield-it-warnings-on-the-looming-threat-of-beyond-human-ai">Personal Essay</a>
+            </cite>
+        </blockquote>
+
+        <a href="#download" download="">Download the essay</a>
+
+        <aside>
+            <address>
+                contact : <a href="mailto:anthropic@gmail.com">gmail</a>
+                <p>phone : 0478 9074623221</p>
+
+                 address : Anthropic PBC548 Market Street, <br>
+                PMB 90375San Francisco,<br>
+                CA 94104-5401United States
+            </address>
+        </aside>
+      </main>
+    <footer>
+        <small>2026 &copy; Anthropic PBC</small>
+            <a href="">privacy policy</a>
+            <a href="">terms and conditions</a>
+            <a href="">Site Map</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <meta name="viewport" content="width=device-width" >
+    <title>Aria Demo</title>
+  </head>
+  <body>
+    <a href='#main-content' class='skip-link' style="visibility: hidden;">Skip to main content</a>
+    <div>
+        <div role="search">
+            <label for="search">Search:</label>
+          <input id="search"
+            type="text"
+          >
+        </div>
+
+        <button aria-label="Close menu">X</button>
+
+        <button aria-expanded="false" aria-controls="menu-id">Toggle</button>
+
+        <div role="alert" aria-live="polite">Notification</div>
+
+        <form>
+             <label for="username">Name:</label>
+            <input id="username" type="text" placeholder="Username" aria-describedby="username-desciption" aria-required="true" name="username">
+            <p id="username-desciption">Enter a username with atleast 6 charachters</p>
+
+             <label for="password">password:</label>
+            <input id="password" type="text" placeholder="Password" aria-describedby="password-desciption" aria-required="true" name="password">
+            <p id="password-desciption">Enter a password with containing charachters and numbers</p>
+
+            <label for="address">Address:</label>
+            <input id="address" type="text" placeholder="address" aria-describedby="address-desciption" aria-required="true" name="address">
+            <p id="address-desciption">Charachter limit is 90</p>
+        </form>
+    </div>
+  </body>
+</html>
