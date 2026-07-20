@@ -6,20 +6,23 @@
     <meta name="viewport" content="width=device-width" >
   </head>
   <body>
+    <header>
+        <h1>Registration Form</h1>
+    </header>
     <main>
       <form action="registration.html">
         <fieldset>
-          <legend>Personal Details</legend>
+          <legend>Personal Details </legend>
           <p>
-            <label for="name">name :</label>
+            <label for="name">name :*</label>
             <input type="text" id="name" required >
           </p>
           <p>
-            <label for="email">email :</label>
+            <label for="email">email :*</label>
             <input type="email" id="email" required>
           </p>
           <p>
-            <label for="phone">Phone :</label>
+            <label for="phone">Phone :*</label>
             <input type="tel" id="phone" required>
           </p>
           <p>
@@ -67,7 +70,7 @@
         <fieldset>
           <legend>Account</legend>
           <p>
-            <label for="username">username :</label>
+            <label for="username">username :*</label>
             <input
               type="text"
               id="username"
@@ -78,7 +81,7 @@
             >
           </p>
           <p>
-            <label for="password">password :</label>
+            <label for="password">password :*</label>
             <input
               type="password"
               id="password"
@@ -89,7 +92,7 @@
             >
           </p>
           <p>
-            <label for="password_confirm">confirm password :</label>
+            <label for="password_confirm">confirm password :*</label>
             <input
               type="password"
               id="password_confirm"
