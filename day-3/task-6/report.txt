@@ -1,0 +1,48 @@
+task 1:
+    lighthouse:
+        performance :100
+        accessibility :100
+        Best practices :100
+        SEO :90
+    axle:
+        issue:"none"
+
+task 2 :
+    lighthouse:
+        performance :100
+        accessibility :100
+        Best practices :100
+        SEO :90
+    axle:
+        issue:"page should contain a level 1 heading"
+        fix:"added level 1 heading to the page"
+        modified file:register.html
+
+task 3 :
+    lighthouse:
+        performance :100
+        accessibility :100
+        Best practices :100
+        SEO :90
+    axle:
+        issue:"page should contain a level 1 heading"
+        modified file:validation.html
+
+task 4 :
+    lighthouse:
+        performance :100
+        accessibility :100
+        Best practices :100
+        SEO :90
+    axle:
+        issue:"none"
+
+task 5 :
+    lighthouse:
+        performance :98 -- improved to 100 by giving proper landmarks in the html file.
+        accessibility :100
+        Best practices :100
+        SEO :90
+    axle:
+        issue:"none"
+        modified files:application.html

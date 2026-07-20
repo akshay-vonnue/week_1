@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <title>application</title>
+    <meta name="viewport" content="width=device-width" >
+  </head>
+  <body>
+    <header>
+        <h1>Software developer</h1>
+    </header>
+    <main>
+      <ol>
+        <li aria-current="step">step 1</li>
+        <li>step 2</li>
+        <li>step 3</li>
+      </ol>
+      <fieldset aria-current="step">
+        <legend>Step 1: Personal Information</legend>
+        <p>
+          <label for="name">name:</label>
+          <input type="text" id="name" >
+        </p>
+        <p>
+          <label for="email">email:</label>
+          <input type="email" id="email" >
+        </p>
+        <p>
+          <label for="phone">phone:</label>
+          <input type="tel" id="phone" >
+        </p>
+        <p>
+          <label for="url">linkedIN url:</label>
+          <input type="url" id="url" >
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Step 2: Work Experience</legend>
+        <p>
+          <label for="role">Current Role:</label>
+          <input type="text" id="role" >
+        </p>
+        <p>
+          <label for="company">Current Company:</label>
+          <input type="text" id="company" >
+        </p>
+        <p>
+          <label for="experience">Years of Experience:</label>
+          <input type="number" id="experience" >
+        </p>
+        <p>
+          <label for="achievements">Achievements</label>
+          <textarea
+            name="achievement"
+            id="achievements"
+            maxlength="500"
+          ></textarea>
+          <small>Max 500 charachters</small>
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Step 3: Documents</legend>
+        <p>
+          <label for="cv">CV</label>
+          <input type="file" accept=".pdf,.docx" id="cv" >
+        </p>
+        <p>
+          <label for="coverletter">Coverletter:</label>
+          <input type="file" accept="application/pdf" id="coverletter" >
+        </p>
+        <p>
+          <label for="portfolio">Portfolio URL:</label>
+          <input type="url" name="portfolio" id="portfolio" >
+        </p>
+      </fieldset>
+    </main>
+  </body>
+</html>
