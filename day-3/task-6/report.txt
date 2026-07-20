@@ -6,6 +6,7 @@ task 1:
         SEO :90
     axle:
         issue:"none"
+
 task 2 :
     lighthouse:
         performance :100
@@ -14,6 +15,8 @@ task 2 :
         SEO :90
     axle:
         issue:"page should contain a level 1 heading"
+        fix:"added level 1 heading to the page"
+        modified file:register.html
 
 task 3 :
     lighthouse:
@@ -23,6 +26,7 @@ task 3 :
         SEO :90
     axle:
         issue:"page should contain a level 1 heading"
+        modified file:validation.html
 
 task 4 :
     lighthouse:
@@ -41,4 +45,4 @@ task 5 :
         SEO :90
     axle:
         issue:"none"
-
+        modified files:application.html
