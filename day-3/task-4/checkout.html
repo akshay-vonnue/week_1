@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <title>checkout</title>
+    <meta name="viewport" content="width=device-width" >
+  </head>
+  <body>
+    <header>
+      <h1>checkout</h1>
+    </header>
+    <main>
+      <form action="example.html">
+        <p>Fields marked * are required</p>
+        <fieldset>
+        <legend>Delivery Address</legend>
+        <p>
+          <label for="full_name">Full name :*</label>
+          <input type="text" id="full_name" required>
+        </p>
+        <p>
+          <label for="address-1">Address line 1 :*</label>
+          <textarea name="address-1" id="address-1" required></textarea>
+        </p>
+        <p>
+          <label for="address-2">Address line 2 :*</label>
+          <textarea name="address-2" id="address-2" required></textarea>
+        </p>
+        <p>
+          <label for="city">City :</label>
+          <input type="text" id="city" >
+        </p>
+        <p>
+          <label for="postcode" >PostCode :*</label>
+          <input type="text" maxlength="6" id="postcode" required>
+        </p>
+        <p>
+          <label for="country">Country :*</label>
+          <select name="delivery_country" id="country" required>
+            <option value="">Select a country</option>
+            <option value="India">India</option>
+            <option value="Argentina">Argentina</option>
+            <option value="Australia">Australia</option>
+            <option value="Brazil">Brazil</option>
+            <option value="Canada">Canada</option>
+            <option value="China">China</option>
+            <option value="France">France</option>
+            <option value="Germany">Germany</option>
+            <option value="Indonesia">Indonesia</option>
+            <option value="Italy">Italy</option>
+            <option value="Japan">Japan</option>
+            <option value="Mexico">Mexico</option>
+            <option value="Russia">Russia</option>
+            <option value="Saudi">Saudi Arabia</option>
+            <option value="southAfrica">South Africa</option>
+            <option value="Southk">South Korea (Republic of Korea)</option>
+            <option value="Turkey">Türkiye (Turkey)</option>
+            <option value="UK">United Kingdom</option>
+            <option value="UnitedStates">United States</option>
+          </select>
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Payment Details</legend>
+        <p>
+          <label for="cardno">Card no :*</label>
+          <input type="text" id="cardno" maxlength="16" required>
+        </p>
+        <p>
+          <label for="expiry">Expiry date :*</label>
+          <input type="month" id="expiry" required>
+        </p>
+        <p>
+          <label for="cvv">CVV :*</label>
+          <input type="password" id="cvv" maxlength="4" title="3 or 4 digits on the back of your card" required aria-describedby="tooltip">
+          <small id="tooltip">3 or 4 digits on the back of your card</small>
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Order Notes :</legend>
+        <p>
+          <label for="note">Note (optional):</label>
+          <textarea name="note" id="note" maxlength="500"></textarea>
+        </p>
+      </fieldset>
+      </form>
+    </main>
+  </body>
+</html>
