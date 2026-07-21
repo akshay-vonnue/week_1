@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <title>registration form</title>
+    <meta name="viewport" content="width=device-width" >
+  </head>
+  <body>
+    <header>
+        <h1>Registration Form</h1>
+    </header>
+    <main>
+      <form action="registration.html">
+        <fieldset>
+          <legend>Personal Details </legend>
+          <p>
+            <label for="name">name :*</label>
+            <input type="text" id="name" required >
+          </p>
+          <p>
+            <label for="email">email :*</label>
+            <input type="email" id="email" required>
+          </p>
+          <p>
+            <label for="phone">Phone :*</label>
+            <input type="tel" id="phone" required>
+          </p>
+          <p>
+            <label for="height">height :</label>
+            <input type="number" id="height" >
+          </p>
+          <p>
+            <label for="portfolio">Portfolio link :</label>
+            <input type="url" id="portfolio" >
+          </p>
+          <p>
+            <label for="date_of_birth">Date of birth :</label>
+            <input type="date" id="date_of_birth" >
+          </p>
+          <p>
+            <label for="current_local_time">Current local time :</label>
+            <input type="datetime-local" id="current_local_time" >
+          </p>
+          <p>
+            <label for="time">time of birth (optional):</label>
+            <input type="time" id="time" >
+          </p>
+          <p>
+            <label for="month">month of birth:</label>
+            <input type="month" id="month" >
+          </p>
+          <p>
+            <label for="week">week of birth:</label>
+            <input type="week" id="week" >
+          </p>
+          <p>
+            <label for="health">Do you have any disability ?</label>
+            <input type="checkbox" id="health" >
+          </p>
+          <p>
+            <label for="birth_certificate">Birth Certificate :</label>
+            <input
+              type="file"
+              accept="application/pdf"
+              id="birth_certificate"
+            >
+          </p>
+          <p></p>
+        </fieldset>
+        <fieldset>
+          <legend>Account</legend>
+          <p>
+            <label for="username">username :*</label>
+            <input
+              type="text"
+              id="username"
+              pattern="[a-zA-Z0-9]_{6-25}"
+              minlength="6"
+              maxlength="15"
+              required
+            >
+          </p>
+          <p>
+            <label for="password">password :*</label>
+            <input
+              type="password"
+              id="password"
+              pattern="[a-zA-Z0-9]"
+              minlength="6"
+              maxlength="20"
+              required
+            >
+          </p>
+          <p>
+            <label for="password_confirm">confirm password :*</label>
+            <input
+              type="password"
+              id="password_confirm"
+              pattern="[a-zA-Z0-9]"
+              minlength="6"
+              maxlength="20"
+              required
+            >
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Preferences</legend>
+          <p>
+            notifications :
+            <label for="notification_activate">yes</label>
+            <input
+              type="radio"
+              id="notification_activate"
+              name="notification"
+            >
+            <label for="notification_deactivate">no</label>
+            <input
+              type="radio"
+              id="notification_deactivate"
+              name="notification"
+            >
+          </p>
+          <p>
+            <label for="skill_range">skill level (1-10):</label>
+            <input type="range" min="1" max="10" id="skill_range" >
+          </p>
+          <p>
+            <label for="color_picker">Profile Color :</label>
+            <input type="color" id="color_picker" >
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Job Details</legend>
+          <p>
+            <label for="job_title_input">Job title :</label>
+            <input type="text" list="job_title" id="job_title_input" >
+            <datalist id="job_title">
+              <option value="software_engineer"></option>
+              <option value="system_engineer"></option>
+              <option value="fullstack_developer"></option>
+              <option value="flutter_developer"></option>
+              <option value="backend_developer"></option>
+              <option value=".net_developer"></option>
+              <option value="oddo_developer"></option>
+              <option value="embedded_engineer"></option>
+            </datalist>
+          </p>
+          <button type="submit">Submit</button>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>
