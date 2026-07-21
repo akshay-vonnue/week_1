@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Image</title>
+    <meta name="viewport" content="width=device-width" />
+  </head>
+  <body>
+    <header>
+      <h1>Image</h1>
+    </header>
+    <main>
+      <picture>
+        <source
+          media="(width < 800px)"
+          srcset="https://picsum.photos/300/300"
+        />
+        <source
+          media="(width >= 800px)"
+          srcset="https://picsum.photos/1200/300"
+        />
+        <img
+          src="elva-800w.jpg"
+          alt="Chris standing up holding his daughter Elva"
+          loading="eager"
+        />
+      </picture>
+
+      <picture>
+        <source
+          media="(width < 800px)"
+          srcset="https://picsum.photos/301/301"
+        />
+        <source
+          media="(width >= 800px)"
+          srcset="https://picsum.photos/1200/300"
+        />
+        <img
+          src="https://picsum.photos/100/100"
+          alt="Chris standing up holding his daughter Elva"
+        />
+      </picture>
+
+      <p>Images</p>
+
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+      />
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+        loading="lazy"
+      />
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+        loading="eager"
+      />
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+        loading="eager"
+      />
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+        loading="eager"
+      />
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+        loading="eager"
+      />
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+      />
+      <img
+        src="https://picsum.photos/800"
+        alt="images"
+        srcset="
+          https://picsum.photos/400   400w,
+          https://picsum.photos/800   800w,
+          https://picsum.photos/1200 1200w
+        "
+        sizes="(max-width:600px) 100vw,(max-width:1200px)50vw,33vw"
+      />
+    </main>
+  </body>
+</html>
